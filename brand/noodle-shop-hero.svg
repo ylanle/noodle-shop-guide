@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 680" role="img" aria-labelledby="title desc">
+  <title id="title">Warm noodle shop counter illustration</title>
+  <desc id="desc">A burgundy and gold restaurant counter with bowls of noodles and a shop sign.</desc>
+  <rect width="900" height="680" fill="#fffaf1"/>
+  <rect y="0" width="900" height="240" fill="#7B1E2D"/>
+  <rect x="70" y="76" width="760" height="120" rx="12" fill="#5d1420"/>
+  <text x="450" y="150" text-anchor="middle" font-family="Georgia,serif" font-size="54" font-weight="700" fill="#C79A2B">Christine Le</text>
+  <text x="450" y="184" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#F8F6F4">NOODLE SHOP GUIDE</text>
+  <rect x="0" y="420" width="900" height="260" fill="#e9ded1"/>
+  <rect x="90" y="318" width="720" height="190" rx="24" fill="#C79A2B"/>
+  <rect x="132" y="344" width="636" height="132" rx="18" fill="#7B1E2D"/>
+  <circle cx="244" cy="404" r="52" fill="#fffaf1"/>
+  <path d="M196 404c26 28 70 28 96 0" fill="none" stroke="#C79A2B" stroke-width="12" stroke-linecap="round"/>
+  <path d="M216 392c12-20 18-20 30 0s18 20 30 0" fill="none" stroke="#7B1E2D" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="450" cy="404" r="52" fill="#fffaf1"/>
+  <path d="M402 404c26 28 70 28 96 0" fill="none" stroke="#C79A2B" stroke-width="12" stroke-linecap="round"/>
+  <path d="M422 392c12-20 18-20 30 0s18 20 30 0" fill="none" stroke="#7B1E2D" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="656" cy="404" r="52" fill="#fffaf1"/>
+  <path d="M608 404c26 28 70 28 96 0" fill="none" stroke="#C79A2B" stroke-width="12" stroke-linecap="round"/>
+  <path d="M628 392c12-20 18-20 30 0s18 20 30 0" fill="none" stroke="#7B1E2D" stroke-width="8" stroke-linecap="round"/>
+  <rect x="142" y="508" width="616" height="86" rx="12" fill="#1F1F1F"/>
+  <rect x="182" y="548" width="536" height="14" rx="7" fill="#C79A2B"/>
+</svg>
